@@ -4,20 +4,6 @@
 
 ```bash
 npm install
-```
-
-## Step 2: Create .env File
-
-Create a `.env` file in the root directory with the following content:
-
-```env
-PORT=5000
-NODE_ENV=development
-MONGO_URI=mongodb://localhost:27017/sme_erp
-JWT_SECRET=your_super_secret_jwt_key_change_this_in_production
-JWT_EXPIRE=1d
-BCRYPT_ROUNDS=10
-```
 
 **Important**: Change `JWT_SECRET` to a strong random string in production!
 
